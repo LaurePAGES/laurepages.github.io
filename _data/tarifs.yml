@@ -22,3 +22,11 @@
     - Questions illimitées par e-mail
   bouton: En discuter
   mise_en_avant: false
+- titre: Pré-état daté
+  prix: 20 €
+  points:
+    - Préparation complète du document
+    - Explication avant l'envoi au notaire
+    - Guide des pièces à réunir offert
+  bouton: Le demander
+  mise_en_avant: false
